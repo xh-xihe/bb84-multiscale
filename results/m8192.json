@@ -1,0 +1,30 @@
+{
+  "m": 8192,
+  "q": "0.13440",
+  "M_scales": 3,
+  "n_branches": 6,
+  "s_pos": [
+    15.5,
+    9.5,
+    4.5
+  ],
+  "kappas": [
+    1.0,
+    5.0,
+    25.0
+  ],
+  "alpha": "0.90",
+  "K_modes": 46,
+  "dps": 72,
+  "j_lo": 630,
+  "j_hi": 1534,
+  "sectors_summed": 905,
+  "missing_trace": "9.58665913127e-39",
+  "dB_nats": "5.018215856306e-28",
+  "dE_lb_nats": "5.1973812740561e-28",
+  "dE_over_dB": "1.035703011",
+  "margin_nats_per_block": "1.7916541775008e-29",
+  "rate_bits_per_pair_lb": "3.1552863731303e-33",
+  "positive": true,
+  "elapsed_sec": 3544.85
+}
